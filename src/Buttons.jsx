@@ -1,17 +1,9 @@
 export function Button() {
     return (
-        <div>I am a button</div>
+        <button>subsecribe</button>
     )
 }
 
-export function ButtonGroup() {
-    return (
-        <div>
-            <button>Btn A</button>
-            <button>Btn B</button>
-        </div>
-    )
-}
 
 export function ButtonWithIcon() {
     return (

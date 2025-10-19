@@ -1,9 +1,12 @@
-import { ButtonWithIcon } from './Buttons'
+import { ButtonWithIcon,Button} from './Buttons'
 
 export default function BottomPart() {
     return (
         <footer>
-            App Footer <ButtonWithIcon></ButtonWithIcon>
+          <h3>this is footer </h3>
+          <br></br>  
+          <ButtonWithIcon></ButtonWithIcon>
+           <Button></Button>
         </footer>
     )
 }
