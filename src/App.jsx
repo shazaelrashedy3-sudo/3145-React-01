@@ -2,6 +2,7 @@ import Alert from './Alert'
 import { Button } from './Buttons'
 import Card from './Card'
 import NavLink from './NavLink'
+import Badge from './Badge'
 
 export default function App() {
     return (
@@ -45,6 +46,31 @@ export default function App() {
                         <li>Magnam, inventore expedita?</li>
                         <li>Numquam, doloremque repellendus!</li>
                     </ul>
+                    <hr/>
+                    
+                      <div>
+<span class="badge text-bg-secondary">Code. Create. Inspire. 💻</span>
+<span class="badge text-bg-primary">Keep shining ✨</span>
+<span class="badge text-bg-warning">Be your own kind of beautiful 🌸
+</span>
+<span class="badge text-bg-info">Dream big, work hard 💪</span>
+<span class="badge text-bg-success">Believe in yourself 🌟</span>
+<span class="badge text-bg-danger">Stay positive, work smart 💼</span>
+
+
+<hr/>
+<h1> <span class="badge text-bg-secondary">Queen of my world 👑</span></h1>
+<h2> <span class="badge text-bg-primary">Sparkle every day ✨</span></h2>
+<h3> <span class="badge text-bg-info">Sweet but smart 🍬</span></h3>
+<h4> <span class="badge text-bg-success">Classy & fabulous 💋</span></h4>
+<h5> <span class="badge text-bg-danger">Just me 💖</span></h5>
+<h6> <span class="badge text-bg-light">Knowledge is power 💡</span></h6>
+<hr/>
+
+
+
+
+        </div>
                 </div>
             </Card>
             {/* <Card header='Cannot Update' />
